@@ -1,0 +1,212 @@
+[
+  {
+    "estacion": "primavera",
+    "nombre": "Ajo",
+    "semilla": "Semillas de ajo",
+    "tiempo_crecimiento": "4 días",
+    "precio_venta": "60o"
+  },
+  {
+    "estacion": "primavera",
+    "nombre": "Allium azul",
+    "semilla": "Allium azul",
+    "tiempo_crecimiento": "7 días",
+    "precio_venta": "50o"
+  },
+  {
+    "estacion": "primavera",
+    "nombre": "Arroz sin moler",
+    "semilla": "Brote de arroz",
+    "tiempo_crecimiento": "5 días",
+    "precio_venta": "30o"
+  },
+  {
+    "estacion": "primavera",
+    "nombre": "Chirivía",
+    "semilla": "Semillas de chirivía",
+    "tiempo_crecimiento": "4 días",
+    "precio_venta": "35o"
+  },
+  {
+    "estacion": "primavera",
+    "nombre": "Col rizada",
+    "semilla": "Semillas de col rizada",
+    "tiempo_crecimiento": "6 días",
+    "precio_venta": "110o"
+  },
+  {
+    "estacion": "primavera",
+    "nombre": "Coliflor",
+    "semilla": "Semillas de coliflor",
+    "tiempo_crecimiento": "12 días",
+    "precio_venta": "175o"
+  },
+  {
+    "estacion": "primavera",
+    "nombre": "Patata",
+    "semilla": "Brote de patata",
+    "tiempo_crecimiento": "6 días",
+    "precio_venta": "80o"
+  },
+  {
+    "estacion": "primavera",
+    "nombre": "Ruibarbo",
+    "semilla": "Brote de ruibarbo",
+    "tiempo_crecimiento": "13 días",
+    "precio_venta": "220o"
+  },
+  {
+    "estacion": "primavera",
+    "nombre": "Tulipán",
+    "semilla": "Bulbo de tulipán",
+    "tiempo_crecimiento": "6 días",
+    "precio_venta": "30o"
+  },
+  {
+    "estacion": "primavera",
+    "nombre": "Zanahoria",
+    "semilla": "Semillas de zanahoria",
+    "tiempo_crecimiento": "3 días",
+    "precio_venta": "35o"
+  },
+  {
+    "estacion": "verano",
+    "nombre": "Amapola",
+    "semilla": "Semillas de amapola",
+    "tiempo_crecimiento": "7 días",
+    "precio_venta": "140o"
+  },
+  {
+    "estacion": "verano",
+    "nombre": "Carambola",
+    "semilla": "Semillas de carambola",
+    "tiempo_crecimiento": "13 días",
+    "precio_venta": "750o"
+  },
+  {
+    "estacion": "verano",
+    "nombre": "Girasol",
+    "semilla": "Semillas de girasol",
+    "tiempo_crecimiento": "8 días",
+    "precio_venta": "80o"
+  },
+  {
+    "estacion": "verano",
+    "nombre": "Lentejuela de verano",
+    "semilla": "Semillas de lentejuela",
+    "tiempo_crecimiento": "8 días",
+    "precio_venta": "90o"
+  },
+  {
+    "estacion": "verano",
+    "nombre": "Lombarda",
+    "semilla": "Semillas de lombarda",
+    "tiempo_crecimiento": "9 días",
+    "precio_venta": "260o"
+  },
+  {
+    "estacion": "verano",
+    "nombre": "Melón",
+    "semilla": "Semillas de melón",
+    "tiempo_crecimiento": "12 días",
+    "precio_venta": "250o"
+  },
+  {
+    "estacion": "verano",
+    "nombre": "Rábano",
+    "semilla": "Semillas de rábano",
+    "tiempo_crecimiento": "6 días",
+    "precio_venta": "90o"
+  },
+  {
+    "estacion": "verano",
+    "nombre": "Trigo",
+    "semilla": "Semillas de trigo",
+    "tiempo_crecimiento": "4 días",
+    "precio_venta": "25o"
+  },
+  {
+    "estacion": "otoño",
+    "nombre": "Alcachofa",
+    "semilla": "Semillas de alcachofa",
+    "tiempo_crecimiento": "8 días",
+    "precio_venta": "160o"
+  },
+  {
+    "estacion": "otoño",
+    "nombre": "Amaranto",
+    "semilla": "Semillas de amaranto",
+    "tiempo_crecimiento": "7 días",
+    "precio_venta": "150o"
+  },
+  {
+    "estacion": "otoño",
+    "nombre": "Brócoli",
+    "semilla": "Semillas de brócoli",
+    "tiempo_crecimiento": "8 días",
+    "precio_venta": "70o"
+  },
+  {
+    "estacion": "otoño",
+    "nombre": "Calabaza",
+    "semilla": "Semillas de calabaza",
+    "tiempo_crecimiento": "13 días",
+    "precio_venta": "320o"
+  },
+  {
+    "estacion": "otoño",
+    "nombre": "Col china",
+    "semilla": "Semillas de col china",
+    "tiempo_crecimiento": "4 días",
+    "precio_venta": "80o"
+  },
+  {
+    "estacion": "otoño",
+    "nombre": "Ñame",
+    "semilla": "Semillas de ñame",
+    "tiempo_crecimiento": "10 días",
+    "precio_venta": "160o"
+  },
+  {
+    "estacion": "otoño",
+    "nombre": "Remolacha",
+    "semilla": "Semillas de remolacha",
+    "tiempo_crecimiento": "6 días",
+    "precio_venta": "100o"
+  },
+  {
+    "estacion": "otoño",
+    "nombre": "Rosa hada",
+    "semilla": "Semillas de hada",
+    "tiempo_crecimiento": "12 días",
+    "precio_venta": "290o"
+  },
+  {
+    "estacion": "invierno",
+    "nombre": "Melón de polvo",
+    "semilla": "Semillas de melón de polvo",
+    "tiempo_crecimiento": "7 días",
+    "precio_venta": "60o"
+  },
+  {
+    "estacion": "cultivos especiales",
+    "nombre": "Baya de gema dulce",
+    "semilla": "Semilla rara",
+    "tiempo_crecimiento": "24 días",
+    "precio_venta": "3.000o"
+  },
+  {
+    "estacion": "cultivos especiales",
+    "nombre": "Fibra vegetal",
+    "semilla": "Semillas de fibra",
+    "tiempo_crecimiento": "7 días",
+    "precio_venta": "1o"
+  },
+  {
+    "estacion": "cultivos especiales",
+    "nombre": "Fruto de taro",
+    "semilla": "Fruto de taro",
+    "tiempo_crecimiento": "10 días",
+    "precio_venta": "100o"
+  }
+]
